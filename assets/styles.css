@@ -203,6 +203,9 @@
 .individual-assets li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:8px;padding:12px 0;border-bottom:1px solid var(--line);font-size:11px;line-height:1.5}
 .asset-kind{font:9px var(--mono);letter-spacing:.5px;color:var(--red)}
 .asset-status{grid-column:2;color:#8a8983;font-size:10px}
+.individual-assets a{color:var(--red-dark);text-decoration:underline;text-underline-offset:3px}
+.individual-assets a:hover{color:var(--red)}
+.individual-video{display:block;width:100%;margin-top:16px;background:#171717;border-radius:8px;aspect-ratio:16/9}
 .individual-method-note{margin:20px 0 0;padding-left:12px;border-left:2px solid var(--red)}
 .individual-expansion-note{margin:22px 0 0;font-style:italic}
 @media(max-width:700px){.individual-phase-grid{grid-template-columns:1fr}.individual-phase>p{min-height:0}.individual-phase{padding:16px}}
