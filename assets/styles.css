@@ -185,3 +185,24 @@
 .bd002-visual-grid .data-figure img{width:100%;height:auto;display:block}
 .bd002-visual-grid .data-figure figcaption{font-size:11px;line-height:1.5}
 @media(max-width:700px){.bd002-visual-grid{grid-template-columns:1fr}}
+
+/* Individual player analysis — reusable study structure */
+.individual-study-list{border-top:1px solid var(--line)}
+.individual-study{border-bottom:1px solid var(--line)}
+.individual-study .study-index{font:10px var(--mono);color:var(--red)}
+.individual-study .project-accordion-content{padding-top:4px}
+.individual-scope,.individual-method-note,.individual-expansion-note{max-width:850px;font-size:12px;line-height:1.8;color:var(--muted)}
+.individual-scope{margin:0 0 22px}
+.individual-phase-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.individual-phase{padding:20px;border:1px solid var(--line);background:rgba(255,255,255,.55);min-width:0}
+.individual-phase-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.individual-phase-head>span{font:10px var(--mono);color:var(--red)}
+.individual-phase-head h3{font:700 17px/1.3 var(--display);margin:0}
+.individual-phase>p{min-height:42px;font-size:11px;line-height:1.7;color:var(--muted)}
+.individual-assets{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.individual-assets li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:8px;padding:12px 0;border-bottom:1px solid var(--line);font-size:11px;line-height:1.5}
+.asset-kind{font:9px var(--mono);letter-spacing:.5px;color:var(--red)}
+.asset-status{grid-column:2;color:#8a8983;font-size:10px}
+.individual-method-note{margin:20px 0 0;padding-left:12px;border-left:2px solid var(--red)}
+.individual-expansion-note{margin:22px 0 0;font-style:italic}
+@media(max-width:700px){.individual-phase-grid{grid-template-columns:1fr}.individual-phase>p{min-height:0}.individual-phase{padding:16px}}
